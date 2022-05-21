@@ -18,7 +18,8 @@ Welcome to the RingEngine wiki!
 |Tests|テスト|
 
 # ソースファイルのエンコード
-
+.editorconfigで指定する。
+Gitのフックスクリプトでチェックする。
 |種類|内容|
 |:-|:-|
 |C, CXX|UTF-8 with BOM|
